@@ -1,4 +1,4 @@
-Sbírka vznikala po dobu 60 let. První etikety byly do sbírky zařazeny v roce 1968. Jednalo se o etikety již neexistující firmy Tavírna sýrů Ronov nad Doubravou (tady bude link).
+Sbírka vznikala po dobu 60 let. [První etikety](https://drive.google.com/file/d/1DLn6cK0P1I6l2OiL4a-g9Lp8AbuGUMkV/view?usp=drive_link) byly do sbírky zařazeny v roce 1968. Jednalo se o etikety již neexistující firmy Tavírna sýrů Ronov nad Doubravou.
 
 Sýrové etikety jsou tištěny na různé materiály - papír, karton, plastové a kovové folie i dřevo (tady bude link). Velikostí se pohybují mezi malinkým trojúhelníčkem (tady bude link)) a etiketou o rozměru kulatého konferenčního stolku (tady bude link). Jsou tvarově velmi rozmanité - trojúhelníkové, čtvercové, obdélníkové, kulaté, oválné, kruhové výseče, tvaru srdce, vinného, javorového, kaštanového, dubového listu a dalších tvarů. V dnešní době se pro balení tvrdých sýrů stále více používá vakuové balení v plastových vaničkách a na měkké sýry různé kelímky (tady bude link). Příklady velikostí a tvarové rozmanitosti etiket (tady bude link "SE - každá jiná"). 
 
