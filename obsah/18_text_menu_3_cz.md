@@ -1,11 +1,11 @@
 Výchozí web je koncipován jako PWA aplikace, můžete si ho tedy uložit jako app na mobil nebo počítač. Nebudete příště muset hledat link, spustíte si sbírku přímo z appky. Pro uložení použijte nativní prostředky Vašeho prohlížeče.
 
-Sbírku si můžete prohlédnout [zde](https://drive.google.com/drive/folders/1h6S-70AdqYTn0CjWG5SNo5utAZYT4B7g?usp=drive_link). Sbírka je uložena na Google Drive, můžete využít všechny dostupné funkce Google Drive, nastavit si zobrazení řádkové, nebo dlaždicové s miniaturami, můžete vyhledávat dle textů na etiketách, nebo prohlížet jednotlivé složky.
+Sbírku si můžete prohlédnout pomocí níže uvedených linků. Sbírka je uložena na Google Drive, můžete využít všechny dostupné funkce Google Drive, nastavit si zobrazení řádkové, nebo dlaždicové s miniaturami, můžete vyhledávat dle textů na etiketách, nebo prohlížet jednotlivé složky.
 
-[cela_sbirka_entire_collection](https://drive.google.com/drive/folders/1h6S-70AdqYTn0CjWG5SNo5utAZYT4B7g?usp=drive_link)
-[•	BELGIE fauna a flora](https://drive.google.com/drive/folders/1kSFBRSEMGmzPOh6WTlYqgtj33cksRpJ0)
-[•	BELGIE trojúhelníčky](https://drive.google.com/drive/folders/1xBM7atXRAl1HuofS-rbfIJWktiIprGld)
-[•	BELGIE evropské kódy](https://drive.google.com/drive/folders/1HVIBrL0qqfv940gO1QAaD7c8oMAI0M4P)
-[•	BELGIE firmy](https://drive.google.com/drive/folders/1ejrnu9K1WI3EgD0ASI7-0GAzHebUF1y2)
+[Česká republika](https://drive.google.com/drive/folders/12NMRqfQ9p4TLzKqZmVAMp0PnUabdT3Q6?usp=drive_link)
+[Francie a Španělsko](https://drive.google.com/drive/folders/1htRn7bhdpCxg17n1Kdper4TA2kdIXhi-?usp=drive_link)
+[svět bez CZ, FR a ES](https://drive.google.com/drive/folders/1Gmry2mTAEv4xsoJn57Tf2-c3LTbKkp24?usp=drive_link)
+[tematicky řazeno - krávy, kohouti, větrné mlýny, mniši atd.](https://drive.google.com/drive/folders/1IF0vXHWXEu4NYZyzqBFqRhagE0rlLBLm?usp=drive_link)
+[kuriozity - první etikety z roku 1968, nejmenší a největší etiketa, dřevěná etiketa](https://drive.google.com/drive/folders/1IQhWx5pMwQRoJyuNuDUuPV4JCnVB0uai?usp=drive_link)
 
 Vyhledávejte dle klíčových slov: fauna, flora, ptáci, birds, trojúhelníčky, vache, jambon
