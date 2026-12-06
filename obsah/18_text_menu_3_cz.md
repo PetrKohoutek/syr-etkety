@@ -1,4 +1,3 @@
-Výchozí web je koncipován jako PWA aplikace, můžete si ho tedy uložit jako app na mobil nebo počítač. Nebudete příště muset hledat link, spustíte si sbírku přímo z appky. Pro uložení použijte nativní prostředky Vašeho prohlížeče.
 
 Sbírku si můžete prohlédnout pomocí níže uvedených linků. Sbírka je uložena na Google Drive, můžete využít všechny dostupné funkce Google Drive, nastavit si zobrazení řádkové, nebo dlaždicové s miniaturami, můžete vyhledávat dle textů na etiketách, nebo prohlížet jednotlivé složky.
 
@@ -12,4 +11,5 @@ Sbírku si můžete prohlédnout pomocí níže uvedených linků. Sbírka je ul
 
 [•	kuriozity - první etikety z roku 1968, nejmenší a největší etiketa, dřevěná etiketa](https://drive.google.com/drive/folders/1IQhWx5pMwQRoJyuNuDUuPV4JCnVB0uai?usp=drive_link)
 
-Vyhledávejte dle klíčových slov: fauna, flora, ptáci, birds, trojúhelníčky, vache, jambon
+
+Výchozí web je koncipován jako PWA aplikace, můžete si ho tedy uložit jako app na mobil nebo počítač. Nebudete příště muset hledat link, spustíte si sbírku přímo z appky. Pro uložení použijte nativní prostředky Vašeho prohlížeče.
