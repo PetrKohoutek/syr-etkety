@@ -1,1 +1,1 @@
-sample text ... anglicky
+sample text ... AJ
