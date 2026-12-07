@@ -89,8 +89,12 @@ body { min-height: 100vh; background: var(--body); }
 }
 @media (orientation: landscape) and (max-height: 600px) and (min-width: 761px) {
   .side-menu {
+    position: sticky;
+    top: var(--header-height);
+    height: calc(100dvh - var(--header-height));
+    min-height: 0;
     justify-content: flex-start;
     overflow-y: auto;
+    overscroll-behavior-y: contain;
   }
 }
-
