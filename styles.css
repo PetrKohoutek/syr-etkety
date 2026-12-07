@@ -87,5 +87,10 @@ body { min-height: 100vh; background: var(--body); }
   margin-left: auto;
   transform: translateY(2px);
 }
-
+@media (orientation: landscape) and (max-height: 600px) and (min-width: 761px) {
+  .side-menu {
+    justify-content: flex-start;
+    overflow-y: auto;
+  }
+}
 
