@@ -1,4 +1,4 @@
-const CACHE = 'syr-etkety-pwa-v7';
+const CACHE = 'syr-etkety-pwa-v8';
 const FILES = [
   './', './index.html', './styles.css', './app.js', './manifest.webmanifest', './icon.svg',
   './icons/icon-192.png', './icons/icon-512.png', './icons/icon-maskable-512.png', './icons/apple-touch-icon.png', './icons/favicon-32.png',
@@ -12,8 +12,8 @@ const FILES = [
   './obsah/17_text_menu_2_aj.md', './obsah/18_text_menu_3_cz.md', './obsah/19_text_menu_3_aj.md',
   './obsah/20_text_menu_4_cz.md', './obsah/21_text_menu_4_aj.md'
 ];
-self.addEventListener('install', (event) => event.waitUntil(caches.open(CACHE).then((cache) => cache.addAll(FILES))));
-self.addEventListener('activate', (event) => event.waitUntil(caches.keys().then((keys) => Promise.all(keys.filter((key) => key !== CACHE).map((key) => caches.delete(key))))));
+self.addEventListener('install', (event) => event.waitUntil(caches.open(CACHE).then((cache) => cache.addAll(FILES)).then(() => self.skipWaiting())));
+self.addEventListener('activate', (event) => event.waitUntil(caches.keys().then((keys) => Promise.all(keys.filter((key) => key !== CACHE).map((key) => caches.delete(key)))).then(() => self.clients.claim())));
 self.addEventListener('fetch', (event) => {
   if (event.request.method !== 'GET') return;
   const requestUrl = new URL(event.request.url);
